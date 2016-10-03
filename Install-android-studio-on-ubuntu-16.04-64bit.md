@@ -8,8 +8,8 @@ Android 개발자 사이트의 가이드 대로 진행하는 설치되지 않는
 
 # 준비사항
 
-1. [[필수 packages 설치|https://github.com/digiry/study/wiki/_new#%ED%95%84%EC%88%98-package-%EC%84%A4%EC%B9%98]]
-2. Android studio 설치 zip 파일로 설치
+1. [[필수 packages 설치|https://github.com/digiry/study/wiki/Install-android-studio-on-ubuntu-16.04-64bit#%ED%95%84%EC%88%98-package-%EC%84%A4%EC%B9%98]]
+2. [[Android studio 설치 zip 파일로 설치|https://github.com/digiry/study/wiki/Install-android-studio-on-ubuntu-16.04-64bit#android-studio-%EC%84%A4%EC%B9%98-zip-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%84%A4%EC%B9%98]]
 
 ## 필수 package 설치
 
